@@ -1,0 +1,23 @@
+ma=5
+def rules():
+    print("Welcome to the game!")
+    print("You have to guess a number between 1 and 100.")
+    print("You have 5 attempts to guess the correct number.")
+    print("Good luck!")
+def play_game():
+    import random
+    num=random.randint(1, 100)
+    for i in range(ma):
+        x=int(input("enter your guess: "))
+        if x==num:
+            print(" You guessed the correct number.")
+            break
+        elif x<num:
+            print("Your guess is too low.")
+        elif x>num:
+            print("Your guess is too high.")
+        else:
+            print("enter a valid guess")
+            
+rules()
+play_game()
